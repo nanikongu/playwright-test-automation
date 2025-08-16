@@ -1,0 +1,156 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\nanaj\\OneDrive\\Desktop\\playwright-automation-framework\\playwright.config.ts",
+    "rootDir": "C:/Users/nanaj/OneDrive/Desktop/playwright-automation-framework/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "C:\\Users\\nanaj\\OneDrive\\Desktop\\playwright-automation-framework\\config\\global-setup.ts",
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/nanaj/OneDrive/Desktop/playwright-automation-framework/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/nanaj/OneDrive/Desktop/playwright-automation-framework/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.51.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "ui\\login.spec.ts",
+      "file": "ui/login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login Page Tests",
+          "file": "ui/login.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should login successfully with valid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16295,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n📋 Starting test: should login successfully with valid credentials\n"
+                        },
+                        {
+                          "text": "📅 2025-08-14T12:07:52.022Z\n"
+                        },
+                        {
+                          "text": "-------------------------------------------\n"
+                        },
+                        {
+                          "text": "🔹 Navigating to login page\n"
+                        },
+                        {
+                          "text": "🔹 Logging in with valid admin credentials\n"
+                        },
+                        {
+                          "text": "🔹 Verifying successful login\n"
+                        },
+                        {
+                          "text": "ℹ️ Successfully logged in and redirected to dashboard\n"
+                        },
+                        {
+                          "text": "-------------------------------------------\n"
+                        },
+                        {
+                          "text": "✅ Test ended: should login successfully with valid credentials\n"
+                        },
+                        {
+                          "text": "⏱️ Duration: 15679ms\n"
+                        },
+                        {
+                          "text": "📅 2025-08-14T12:08:05.008Z\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-14T12:07:48.164Z",
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "25217b8bb4316ea872c4-d3bb7a53a427f754cef6",
+              "file": "ui/login.spec.ts",
+              "line": 34,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-08-14T12:07:43.152Z",
+    "duration": 23733.231,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
